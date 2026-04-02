@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed": "#dae2ff",
+              "primary-fixed-dim": "#b2c5ff",
+              "on-secondary-fixed": "#0d1c2e",
+              "error-container": "#ffdad6",
+              "on-secondary-container": "#57657a",
+              "on-primary": "#ffffff",
+              "surface-container-high": "#e2e7ff",
+              "surface-dim": "#d2d9f4",
+              "secondary-container": "#d5e3fc",
+              "on-tertiary-fixed-variant": "#004f58",
+              "on-primary-fixed": "#001848",
+              "primary-container": "#0052cc",
+              "outline": "#737685",
+              "tertiary": "#004a54",
+              "on-tertiary-fixed": "#001f24",
+              "inverse-on-surface": "#eef0ff",
+              "on-error": "#ffffff",
+              "surface-bright": "#faf8ff",
+              "primary": "#003d9b",
+              "on-surface": "#131b2e",
+              "surface-container-highest": "#dae2fd",
+              "on-surface-variant": "#434654",
+              "on-background": "#131b2e",
+              "surface-variant": "#dae2fd",
+              "tertiary-container": "#006470",
+              "background": "#faf8ff",
+              "surface-tint": "#0c56d0",
+              "on-secondary": "#ffffff",
+              "surface-container-low": "#f2f3ff",
+              "inverse-primary": "#b2c5ff",
+              "surface-container": "#eaedff",
+              "outline-variant": "#c3c6d6",
+              "on-tertiary-container": "#33e6ff",
+              "error": "#ba1a1a",
+              "secondary": "#515f74",
+              "tertiary-fixed": "#9cf0ff",
+              "on-error-container": "#93000a",
+              "on-primary-fixed-variant": "#0040a2",
+              "surface": "#faf8ff",
+              "inverse-surface": "#283044",
+              "tertiary-fixed-dim": "#00daf3",
+              "secondary-fixed": "#d5e3fc",
+              "on-tertiary": "#ffffff",
+              "secondary-fixed-dim": "#b9c7df",
+              "on-secondary-fixed-variant": "#3a485b",
+              "on-primary-container": "#c4d2ff"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+        }
+        .asymmetric-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-slate-50/80 dark:bg-slate-950/80 backdrop-blur-md shadow-xl shadow-blue-900/5">
+<div class="flex justify-between items-center px-8 h-20 max-w-7xl mx-auto">
+<a href="index.html" 
+   class="text-2xl font-black tracking-tighter text-blue-800 dark:text-cyan-500 hover:opacity-80 transition">
+    AK Tech Solutions
+</a>
+<div class="hidden md:flex gap-8 items-center font-manrope tracking-tight font-bold">
+<a class="text-blue-700 dark:text-blue-400 border-b-2 border-blue-600 dark:border-blue-400 pb-1" href="./service.html">Services</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-colors" href="./products.html">Products</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-colors" href="./about.html">About</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-colors" href="./contact.html">Contact</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-6 py-2.5 rounded-lg font-bold hover:opacity-80 transition-all scale-95 active:scale-90 duration-200">
+                    Get Started
+                </button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative overflow-hidden bg-surface py-24 md:py-32 px-8">
+<div class="max-w-7xl mx-auto asymmetric-grid gap-8">
+<div class="col-span-12 lg:col-span-8 flex flex-col justify-center">
+<span class="text-label uppercase tracking-widest text-primary font-bold mb-4">Precision Architecture</span>
+<h1 class="text-5xl md:text-7xl font-headline font-extrabold tracking-tight text-on-surface mb-8 leading-tight">
+                        Engineered for <span class="text-primary-container">Excellence.</span>
+</h1>
+<p class="text-xl md:text-2xl text-on-surface-variant max-w-2xl leading-relaxed">
+                        We engineer high-performance digital systems that scale with your business — from custom web platforms to AI-driven automation.
+                    </p>
+</div>
+<div class="col-span-12 lg:col-span-4 relative mt-12 lg:mt-0">
+<div class="aspect-square rounded-xl overflow-hidden shadow-2xl shadow-primary/10">
+<img class="w-full h-full object-cover" data-alt="Futuristic architectural workspace with abstract blue glowing interfaces and clean minimalist desk setup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXnQA87WOjczlVehEvtExEctaxUT3YN3Smu5h_tCDHCfzFyIJC8w4i2gO1aNzUBQ87OiVST0GkPj9qY1I9cMMCAP0IWx9yFqPGPkquf7Ao_qwxWuVR4RW-OYgJ6N-nD8CuKNEYPl9X9JY35IR0OJEuTsdtNzOkZI88lLEGe5t9qxeEpAKDdLNDzteLpXObrcjCW0o8nbJkZrDTEnsoa-TsWnKXIV38S0dq4yhsJSj8HOB4y0uC__QH8RBmWoP-rm00psaHo260RqGl"/>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-surface-container-lowest p-6 rounded-xl shadow-xl max-w-xs">
+<p class="text-sm font-medium text-secondary italic">"The Precision Architect approach transforms digital complexity into operational mastery."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section with SideNavBar Shell Logic -->
+<section class="bg-surface-container-low py-24 px-8">
+<div class="max-w-7xl mx-auto flex gap-12">
+<!-- SideNavBar Component Shell -->
+<aside class="hidden lg:flex flex-col py-8 h-fit sticky top-32 w-64 bg-slate-100 dark:bg-slate-900 font-inter text-sm font-medium">
+<div class="px-8 mb-10">
+<h3 class="font-manrope font-extrabold text-blue-900 dark:text-blue-100 text-lg">Services</h3>
+<p class="text-xs text-slate-500">The Precision Architect</p>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="bg-white dark:bg-slate-950 text-blue-700 dark:text-blue-300 rounded-l-full ml-4 pl-4 py-3 flex items-center gap-3 shadow-sm hover:translate-x-1 transition-transform ease-in-out duration-300" href="#web">
+<span class="material-symbols-outlined" data-icon="code">code</span>
+                            Web Dev
+                        </a>
+<a class="text-slate-500 dark:text-slate-500 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-lg mx-4 py-3 px-4 flex items-center gap-3 hover:translate-x-1 transition-transform ease-in-out duration-300" href="#mobile">
+<span class="material-symbols-outlined" data-icon="smartphone">smartphone</span>
+                            Mobile
+                        </a>
+<a class="text-slate-500 dark:text-slate-500 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-lg mx-4 py-3 px-4 flex items-center gap-3 hover:translate-x-1 transition-transform ease-in-out duration-300" href="#ai">
+<span class="material-symbols-outlined" data-icon="psychology">psychology</span>
+                            AI &amp; Auto
+                        </a>
+<a class="text-slate-500 dark:text-slate-500 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-lg mx-4 py-3 px-4 flex items-center gap-3 hover:translate-x-1 transition-transform ease-in-out duration-300" href="#enterprise">
+<span class="material-symbols-outlined" data-icon="settings_suggest">settings_suggest</span>
+                            Enterprise
+                        </a>
+</nav>
+</aside>
+<!-- Service Cards Bento-ish Grid -->
+<div class="flex-1 space-y-12">
+<!-- Service 1: Custom Web Development -->
+<div class="bg-surface-container-lowest rounded-xl p-10 shadow-sm hover:translate-y-[-4px] transition-all duration-300 group" id="web">
+<div class="flex flex-col md:flex-row gap-10">
+<div class="flex-1">
+<div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="code">code</span>
+</div>
+<h2 class="text-3xl font-headline font-bold text-on-surface mb-4">Custom Web Development</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                                    We build fast, scalable, and secure web applications tailored to your business needs. From simple websites to complex platforms, our solutions are designed for performance and growth.
+                                </p>
+<button class="mt-8 flex items-center gap-2 text-primary font-bold hover:gap-4 transition-all">
+                                    Explore Solution <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="w-full md:w-80 h-48 rounded-lg overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover" data-alt="Modern high-resolution code editor on multiple screens with vibrant syntax highlighting in a dark studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi7rzGoB002dMAZBfFINZQZjKI7VefGNsfVA0A6mYvQnooQJHrS9M0WtHcxvEWXYFVrxN3tByggieC2Ij4HZRnCVybH9CQtPPLUYtOrVy8R96T1sC-n3dm2T26AGpkYkoCjMETUqKE3vhvyOmrHzW6VuNYpq4UOj6DcaSmWXBVcpA671FSngtn4X4UnfSLFainhOYRSYCJiYrlf3GbaLBtMLIzv6218VyJRWSLzY2O2VIVBiUWGNr--ETQvVcyBPXupCkICpmH-3cb"/>
+</div>
+</div>
+</div>
+<!-- Service 2: Mobile App Solutions -->
+<div class="bg-surface-container-lowest rounded-xl p-10 shadow-sm hover:translate-y-[-4px] transition-all duration-300 group" id="mobile">
+<div class="flex flex-col md:flex-row-reverse gap-10">
+<div class="flex-1 text-right md:text-left">
+<div class="w-14 h-14 bg-secondary-container rounded-full flex items-center justify-center text-on-secondary-container mb-6 ml-auto md:ml-0">
+<span class="material-symbols-outlined text-3xl" data-icon="smartphone">smartphone</span>
+</div>
+<h2 class="text-3xl font-headline font-bold text-on-surface mb-4">Mobile App Solutions</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                                    We create modern, user-friendly mobile applications that deliver seamless experiences across devices, helping your business stay connected with users anytime, anywhere.
+                                </p>
+<button class="mt-8 flex items-center gap-2 text-primary font-bold hover:gap-4 transition-all ml-auto md:ml-0">
+                                    Explore Mobile <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="w-full md:w-80 h-48 rounded-lg overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover" data-alt="Hands holding a sleek smartphone displaying a modern minimalist application UI with smooth blue gradients" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8I_Pe436v2XWP8DuxPUrDIn91bcIZt8R6UGihRcnkt3rhU0wr1Kcg9fTW8lk8AmQD9Hx5NtDzwqzVO6k6h7aaXCMPkslddKyYnll6DuJ2JxA38sCK3o7TnaCpG0IPxL-JkbnNmqLrPRzGlLnP3uaZuQHtSqHT2dXp2eLaQO2KOxgBsFne59pfx_KVL_8f01N_B2aGmEgbCrQOdUQ6gkQKadIJsUF9PudxmsprkStnJfHpWFDyIMi54s99slghIXxR6I6iyIGgyvna"/>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Service 3: AI Integration & Automation -->
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-sm hover:translate-y-[-4px] transition-all duration-300 relative overflow-hidden group" id="ai">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-8xl" data-icon="psychology">psychology</span>
+</div>
+<div class="w-12 h-12 bg-tertiary-fixed-dim/20 rounded-lg flex items-center justify-center text-tertiary mb-6">
+<span class="material-symbols-outlined text-2xl" data-icon="psychology">psychology</span>
+</div>
+<h2 class="text-2xl font-headline font-bold text-on-surface mb-4">AI Integration &amp; Automation</h2>
+<p class="text-on-surface-variant mb-6">
+                                Leverage the power of AI to automate processes, improve efficiency, and gain insights. We integrate intelligent solutions into your systems to give you a competitive edge.
+                            </p>
+<div class="h-1 w-20 bg-tertiary-fixed-dim rounded-full"></div>
+</div>
+<!-- Service 4: Business Software Solutions -->
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-sm hover:translate-y-[-4px] transition-all duration-300 relative overflow-hidden group" id="enterprise">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-8xl" data-icon="settings_suggest">settings_suggest</span>
+</div>
+<div class="w-12 h-12 bg-primary-fixed-dim/20 rounded-lg flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-2xl" data-icon="settings_suggest">settings_suggest</span>
+</div>
+<h2 class="text-2xl font-headline font-bold text-on-surface mb-4">Business Software Solutions</h2>
+<p class="text-on-surface-variant mb-6">
+                                We develop customized ERP and business management systems to streamline operations, manage data efficiently, and improve decision-making.
+                            </p>
+<div class="h-1 w-20 bg-primary-fixed-dim rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Specialized Component: The "Data Halo" -->
+<section class="py-24 px-8 bg-surface">
+<div class="max-w-4xl mx-auto text-center relative">
+<div class="absolute inset-0 bg-tertiary-container/10 blur-[100px] rounded-full -z-10 scale-150"></div>
+<h3 class="text-4xl font-headline font-extrabold mb-6">Built for Performance</h3>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-12 mt-12">
+<div>
+<p class="text-5xl font-black text-primary mb-2">99.9%</p>
+<p class="text-xs uppercase tracking-widest text-slate-500 font-bold">Uptime Reliable</p>
+</div>
+<div>
+<p class="text-5xl font-black text-primary mb-2">250ms</p>
+<p class="text-xs uppercase tracking-widest text-slate-500 font-bold">Avg Response</p>
+</div>
+<div>
+<p class="text-5xl font-black text-primary mb-2">15+</p>
+<p class="text-xs uppercase tracking-widest text-slate-500 font-bold">Global Industries</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 border-t-0">
+<div class="w-full py-12 px-8 flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto">
+<div class="mb-8 md:mb-0 text-center md:text-left">
+<div class="font-manrope font-bold text-lg text-slate-900 dark:text-slate-100 mb-2">AK Tech Solutions</div>
+<p class="font-inter text-xs uppercase tracking-widest text-slate-500">© 2024 AK Tech Solutions. Precision Engineering for the Digital Age.</p>
+</div>
+<div class="flex gap-8 items-center">
+<a class="font-inter text-xs uppercase tracking-widest text-slate-400 hover:text-blue-500 hover:underline decoration-blue-500 underline-offset-4 transition-all duration-300" href="#">Privacy Policy</a>
+<a class="font-inter text-xs uppercase tracking-widest text-slate-400 hover:text-blue-500 hover:underline decoration-blue-500 underline-offset-4 transition-all duration-300" href="#">Terms of Service</a>
+<a class="font-inter text-xs uppercase tracking-widest text-slate-400 hover:text-blue-500 hover:underline decoration-blue-500 underline-offset-4 transition-all duration-300" href="#">Security</a>
+<a class="font-inter text-xs uppercase tracking-widest text-slate-400 hover:text-blue-500 hover:underline decoration-blue-500 underline-offset-4 transition-all duration-300" href="#">Status</a>
+</div>
+</div>
+</footer>
+</body></html>

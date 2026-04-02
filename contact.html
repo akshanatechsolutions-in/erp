@@ -227,4 +227,27 @@
             </div>
 </div>
 </footer>
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const params = {
+        from_name: document.getElementById("name").value,
+        from_email: document.getElementById("email").value,
+        phone: document.getElementById("phone").value,
+        message: document.getElementById("message").value
+    };
+
+    // Send to YOU
+    emailjs.send("service_sspca3n", "template_azcvd8n", params);
+
+    // Send to USER
+    emailjs.send("service_sspca3n", "template_u0o5gf8", params)
+        .then(() => {
+            alert("✅ Message sent!");
+            document.getElementById("contactForm").reset();
+        })
+        .catch(err => console.log(err));
+});
+</script>
 </body></html>
